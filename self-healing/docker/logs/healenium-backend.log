@@ -1,0 +1,92 @@
+2026-05-21 21:41:52.139  INFO 7 - [       main] c.epam.healenium.Application     : Starting Application v3.4.9 using Java 23.0.2 with PID 7 (/healenium-backend.jar started by root in /) 
+2026-05-21 21:41:52.143  INFO 7 - [       main] c.epam.healenium.Application     : No active profile set, falling back to 1 default profile: "default" 
+2026-05-21 21:41:54.080  INFO 7 - [       main] .RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode. 
+2026-05-21 21:41:54.252  INFO 7 - [       main] .RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 161 ms. Found 4 JPA repository interfaces. 
+2026-05-21 21:41:54.879  INFO 7 - [       main] o.s.b.w.e.t.TomcatWebServer      : Tomcat initialized with port 7878 (http) 
+2026-05-21 21:41:54.895  INFO 7 - [       main] o.a.c.core.StandardService       : Starting service [Tomcat] 
+2026-05-21 21:41:54.896  INFO 7 - [       main] o.a.c.core.StandardEngine        : Starting Servlet engine: [Apache Tomcat/10.1.42] 
+2026-05-21 21:41:54.929  INFO 7 - [       main] o.a.c.c.C.[.[localhost].[/]      : Initializing Spring embedded WebApplicationContext 
+2026-05-21 21:41:54.930  INFO 7 - [       main] rvletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2690 ms 
+2026-05-21 21:41:55.190  INFO 7 - [       main] c.z.hikari.HikariDataSource      : HikariPool-1 - Starting... 
+2026-05-21 21:41:55.355  INFO 7 - [       main] c.z.hikari.HikariDataSource      : HikariPool-1 - Start completed. 
+2026-05-21 21:41:55.450  INFO 7 - [       main] liquibase.database               : Set default schema name to healenium 
+2026-05-21 21:41:55.917  INFO 7 - [       main] liquibase.changelog              : Creating database changelog table with name: healenium.databasechangelog 
+2026-05-21 21:41:55.953  INFO 7 - [       main] liquibase.changelog              : Reading from healenium.databasechangelog 
+2026-05-21 21:41:56.068  INFO 7 - [       main] liquibase.snapshot               : Creating snapshot 
+2026-05-21 21:41:56.171  INFO 7 - [       main] liquibase.lockservice            : Successfully acquired change log lock 
+2026-05-21 21:41:56.173  INFO 7 - [       main] liquibase.command                : Using deploymentId: 9388915169 
+2026-05-21 21:41:56.175  INFO 7 - [       main] liquibase.changelog              : Reading from healenium.databasechangelog 
+2026-05-21 21:41:56.206  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/001_createSequence.xml::3::nkobzev 
+2026-05-21 21:41:56.212  INFO 7 - [       main] liquibase.changelog              : Sequence healing_result_seq created 
+2026-05-21 21:41:56.215  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/001_createSequence.xml::3::nkobzev ran successfully in 7ms 
+2026-05-21 21:41:56.224  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/002_selector.xml::5::nkobzev 
+2026-05-21 21:41:56.232  INFO 7 - [       main] liquibase.changelog              : Table SELECTOR created 
+2026-05-21 21:41:56.235  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/002_selector.xml::5::nkobzev ran successfully in 9ms 
+2026-05-21 21:41:56.241  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/002_selector.xml::6::nkobzev 
+2026-05-21 21:41:56.257  INFO 7 - [       main] liquibase.snapshot               : Creating snapshot 
+2026-05-21 21:41:56.265  INFO 7 - [       main] liquibase.changelog              : Index SELECTOR_PK created 
+2026-05-21 21:41:56.267  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/002_selector.xml::6::nkobzev ran successfully in 25ms 
+2026-05-21 21:41:56.274  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/003_healing.xml::7::nkobzev 
+2026-05-21 21:41:56.281  INFO 7 - [       main] liquibase.changelog              : Table HEALING created 
+2026-05-21 21:41:56.283  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/003_healing.xml::7::nkobzev ran successfully in 8ms 
+2026-05-21 21:41:56.290  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/003_healing.xml::8::nkobzev 
+2026-05-21 21:41:56.305  INFO 7 - [       main] liquibase.snapshot               : Creating snapshot 
+2026-05-21 21:41:56.312  INFO 7 - [       main] liquibase.changelog              : Index HEALING_PK created 
+2026-05-21 21:41:56.317  INFO 7 - [       main] liquibase.changelog              : Foreign key constraint added to HEALING (SELECTOR_ID) 
+2026-05-21 21:41:56.319  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/003_healing.xml::8::nkobzev ran successfully in 28ms 
+2026-05-21 21:41:56.324  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/004_healingResult.xml::9::nkobzev 
+2026-05-21 21:41:56.331  INFO 7 - [       main] liquibase.changelog              : Table HEALING_RESULT created 
+2026-05-21 21:41:56.333  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/004_healingResult.xml::9::nkobzev ran successfully in 8ms 
+2026-05-21 21:41:56.339  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/004_healingResult.xml::10::nkobzev 
+2026-05-21 21:41:56.367  INFO 7 - [       main] liquibase.snapshot               : Creating snapshot 
+2026-05-21 21:41:56.378  INFO 7 - [       main] liquibase.changelog              : Index HEALING_RESULT_PK created 
+2026-05-21 21:41:56.384  INFO 7 - [       main] liquibase.changelog              : Foreign key constraint added to HEALING_RESULT (HEALING_ID) 
+2026-05-21 21:41:56.386  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/004_healingResult.xml::10::nkobzev ran successfully in 46ms 
+2026-05-21 21:41:56.392  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/005_report.xml::11::nkobzev 
+2026-05-21 21:41:56.400  INFO 7 - [       main] liquibase.changelog              : Table REPORT created 
+2026-05-21 21:41:56.402  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/005_report.xml::11::nkobzev ran successfully in 9ms 
+2026-05-21 21:41:56.409  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/005_report.xml::12::nkobzev 
+2026-05-21 21:41:56.430  INFO 7 - [       main] liquibase.snapshot               : Creating snapshot 
+2026-05-21 21:41:56.437  INFO 7 - [       main] liquibase.changelog              : Index REPORT_PK created 
+2026-05-21 21:41:56.439  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/005_report.xml::12::nkobzev ran successfully in 29ms 
+2026-05-21 21:41:56.443  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/006_command_and_healingenable_column.xml::13::nkobzev 
+2026-05-21 21:41:56.446  INFO 7 - [       main] liquibase.changelog              : Columns COMMAND(VARCHAR(264)),ENABLE_HEALING(BOOLEAN) added to SELECTOR 
+2026-05-21 21:41:56.448  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/006_command_and_healingenable_column.xml::13::nkobzev ran successfully in 4ms 
+2026-05-21 21:41:56.452  INFO 7 - [       main] liquibase.ui                     : Running Changeset: changelog/007_report_version_column.xml::14::alex 
+2026-05-21 21:41:56.455  INFO 7 - [       main] liquibase.changelog              : Columns version(BIGINT) added to REPORT 
+2026-05-21 21:41:56.457  INFO 7 - [       main] liquibase.changelog              : ChangeSet changelog/007_report_version_column.xml::14::alex ran successfully in 5ms 
+2026-05-21 21:41:56.465  INFO 7 - [       main] liquibase.util                   : UPDATE SUMMARY 
+2026-05-21 21:41:56.465  INFO 7 - [       main] liquibase.util                   : Run:                         11 
+2026-05-21 21:41:56.466  INFO 7 - [       main] liquibase.util                   : Previously run:               0 
+2026-05-21 21:41:56.467  INFO 7 - [       main] liquibase.util                   : Filtered out:                 0 
+2026-05-21 21:41:56.468  INFO 7 - [       main] liquibase.util                   : ------------------------------- 
+2026-05-21 21:41:56.469  INFO 7 - [       main] liquibase.util                   : Total change sets:           11 
+2026-05-21 21:41:56.470  INFO 7 - [       main] liquibase.util                   : Update summary generated 
+2026-05-21 21:41:56.472  INFO 7 - [       main] liquibase.command                : Update command completed successfully. 
+2026-05-21 21:41:56.474  INFO 7 - [       main] liquibase.ui                     : Liquibase: Update has been successful. Rows affected: 0 
+2026-05-21 21:41:56.477  INFO 7 - [       main] liquibase.lockservice            : Successfully released change log lock 
+2026-05-21 21:41:56.480  INFO 7 - [       main] liquibase.command                : Command execution complete 
+2026-05-21 21:41:58.985  INFO 7 - [       main] o.h.j.internal.util.LogHelper    : HHH000204: Processing PersistenceUnitInfo [name: default] 
+2026-05-21 21:41:59.033  INFO 7 - [       main] org.hibernate.Version            : HHH000412: Hibernate ORM core version 6.6.18.Final 
+2026-05-21 21:41:59.061  INFO 7 - [       main] o.h.c.i.RegionFactoryInitiator   : HHH000026: Second-level cache disabled 
+2026-05-21 21:41:59.309  INFO 7 - [       main] .o.j.p.SpringPersistenceUnitInfo : No LoadTimeWeaver setup: ignoring JPA class transformer 
+2026-05-21 21:41:59.323  WARN 7 - [       main] org.hibernate.orm.deprecation    : HHH90000021: Encountered deprecated setting [hibernate.temp.use_jdbc_metadata_defaults], use [hibernate.boot.allow_jdbc_metadata_access] instead 
+2026-05-21 21:41:59.339  WARN 7 - [       main] org.hibernate.orm.deprecation    : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default) 
+2026-05-21 21:41:59.354  INFO 7 - [       main] o.h.orm.connections.pooling      : HHH10001005: Database info:\n 	Database JDBC URL [undefined/unknown]\n 	Database driver: undefined/unknown\n 	Database version: 12.0\n 	Autocommit mode: undefined/unknown\n 	Isolation level: <unknown>\n 	Minimum pool size: undefined/unknown\n 	Maximum pool size: undefined/unknown 
+2026-05-21 21:42:00.156  WARN 7 - [       main] o.h.m.internal.MetadataContext   : HHH015011: Unable to locate static metamodel field : com.epam.healenium.model.domain.Selector_#nodePathWrapper; this may or may not indicate a problem with the static metamodel 
+2026-05-21 21:42:00.161  INFO 7 - [       main] h.e.t.j.p.i.JtaPlatformInitiator : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) 
+2026-05-21 21:42:00.165  INFO 7 - [       main] ontainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default' 
+2026-05-21 21:42:00.565  INFO 7 - [       main] o.s.d.j.r.q.QueryEnhancerFactory : Hibernate is in classpath; If applicable, HQL parser will be used. 
+2026-05-21 21:42:00.986  INFO 7 - [       main] .a.w.s.WelcomePageHandlerMapping : Adding welcome page template: index 
+2026-05-21 21:42:01.378  INFO 7 - [       main] .s.b.a.e.w.EndpointLinksResolver : Exposing 1 endpoint beneath base path '/actuator' 
+2026-05-21 21:42:01.451  INFO 7 - [       main] o.s.b.w.e.t.TomcatWebServer      : Tomcat started on port 7878 (http) with context path '/' 
+2026-05-21 21:42:01.533  INFO 7 - [       main] c.epam.healenium.Application     : Started Application in 10.63 seconds (process running for 12.483) 
+2026-05-21 21:46:18.162  INFO 7 - [7878-exec-1] o.a.c.c.C.[.[localhost].[/]      : Initializing Spring DispatcherServlet 'dispatcherServlet' 
+2026-05-21 21:46:18.163  INFO 7 - [7878-exec-1] o.s.w.s.DispatcherServlet        : Initializing Servlet 'dispatcherServlet' 
+2026-05-21 21:46:18.166  INFO 7 - [7878-exec-1] o.s.w.s.DispatcherServlet        : Completed initialization in 3 ms 
+2026-05-21 21:47:08.760  INFO 7 - [7878-exec-7] healenium                        : [Save Elements] Request: By.cssSelector([id="email"]) 
+2026-05-21 21:47:08.845  INFO 7 - [7878-exec-8] healenium                        : [Save Elements] Request: By.cssSelector([id="senha"]) 
+2026-05-21 21:47:08.895  INFO 7 - [7878-exec-9] healenium                        : [Save Elements] Request: By.xpath(//button[@type='submit']) 
+2026-05-21 21:47:10.193  INFO 7 - [878-exec-10] healenium                        : [Save Elements] Request: By.cssSelector(div.alert.alert-success) 
+2026-05-21 21:47:26.678  INFO 7 - [7878-exec-7] healenium                        : [Save Elements] Request: By.xpath(//button[@type='submit']) 
+2026-05-21 21:47:38.850  INFO 7 - [7878-exec-6] healenium                        : [Save Elements] Request: By.xpath(//button[@type='submit']) 

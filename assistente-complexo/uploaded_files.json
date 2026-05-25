@@ -1,0 +1,23 @@
+[
+  {
+    "id": "files/p9t902wdv5hl",
+    "uri": "https://generativelanguage.googleapis.com/v1beta/files/p9t902wdv5hl",
+    "name": "CursoQA-casos_de_teste.txt",
+    "mime_type": "text/plain",
+    "size_bytes": 622
+  },
+  {
+    "id": "files/x3bdclnk3yl3",
+    "uri": "https://generativelanguage.googleapis.com/v1beta/files/x3bdclnk3yl3",
+    "name": "CursoQA-regras_negocio.pdf",
+    "mime_type": "application/pdf",
+    "size_bytes": 58977
+  },
+  {
+    "id": "files/46kd8d241egd",
+    "uri": "https://generativelanguage.googleapis.com/v1beta/files/46kd8d241egd",
+    "name": "CursoQA-relatorio_bugs.txt",
+    "mime_type": "text/plain",
+    "size_bytes": 515
+  }
+]
